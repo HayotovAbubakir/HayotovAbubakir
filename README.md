@@ -22,7 +22,7 @@ Across them: React, TypeScript and JavaScript on the front, Supabase and Firebas
 
 ### Contact
 
-- Portfolio: [abubakir-hayotov.hayotovabubakir.workers.dev](https://abubakir-hayotov.hayotovabubakir.workers.dev)
+- Portfolio: [portfolio.kamolproject.com](https://portfolio.kamolproject.com)
 - Email: hayotovabubakir@gmail.com
 - LinkedIn: [abubakir-hayotov](https://linkedin.com/in/abubakir-hayotov-858a84366)
 - Telegram: [@abucha_o8](https://t.me/abucha_o8)
